@@ -1,12 +1,12 @@
 
 
 //First task
-// let name="Qasim"
-// let school="sms akesp"
-// let grade="8"
-// alert("Welcome to our school");
-// alert("Welcome to sms aga khan");
-// alert("Have a nice day");
+ let name="Qasim"
+ let school="sms akesp"
+ let grade="8"
+ alert("Welcome to our school");
+ alert("Welcome to sms aga khan");
+ alert("Have a nice day");
 
 //Second task
 //let userInput =prompt("Enter your name");
